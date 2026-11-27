@@ -57,7 +57,7 @@ for i, m in enumerate(methods):
             for b in range(len(cols)):
                 ax.text(b, a, f"{Mn[a, b]:.2f}", ha="center", va="center", fontsize=7, color="w" if Mn[a, b] > .5 else "#222")
         ax.set_xticks(range(len(cols))); ax.set_xticklabels(cols, fontsize=6.5); ax.set_yticks(range(3)); ax.set_yticklabels(GT, fontsize=6.5)
-        ax.set_title(f"{m} — {'old' if v == 2 else 'new'} sims (v{v})\nmapped macro-F1 {f1:.2f}, acc {acc:.2f}", fontsize=7)
+        ax.set_title(f"{m}, {'old' if v == 2 else 'new'} sims (v{v})\nmapped macro-F1 {f1:.2f}, acc {acc:.2f}", fontsize=7)
 fig.supylabel("true state (per frame)", fontsize=7); fig.supxlabel("predicted (each method's own states)", fontsize=7)
 fig.tight_layout(); os.makedirs("figures", exist_ok=True)
 fig.savefig("figures/benchmark_confusion.png", dpi=250)
