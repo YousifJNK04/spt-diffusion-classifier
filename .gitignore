@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+results/
+benchmark/results/*.npz
+benchmark/results/*.npy
+benchmark/results/*.pkl
+mlruns/
+*.log

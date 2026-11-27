@@ -1,0 +1,5 @@
+numpy>=1.23,<2
+torch>=1.13
+matplotlib>=3.6
+fbm>=0.3
+xgboost>=1.7      # baseline only
